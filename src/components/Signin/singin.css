@@ -1,0 +1,78 @@
+.body {
+  background: linear-gradient(90deg, #1f2937, #111827);
+ 
+  
+}
+
+.nav-link {
+  color: #d1d5db !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: white !important;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #4338ca;
+}
+
+.text1{
+    font-size: 20px;
+    font-weight: 400;
+    color: white;
+}
+
+.singin {
+    background: #1f2937;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.footer-section {
+  background: linear-gradient(90deg, #1f2937, #111827);
+}
+
+.footer-text {
+  color: #9ca3af;
+  line-height: 1.6;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer-links li {
+  color: #9ca3af;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links li:hover {
+  color: #ffffff;
+}
+
+.social-icons i {
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #9ca3af;
+}
+
+.social-icons i:hover {
+  color: #4f46e5;
+}
+
+.logo-box {
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(135deg, #4f46e5, #3b82f6);
+  border-radius: 6px;
+}
